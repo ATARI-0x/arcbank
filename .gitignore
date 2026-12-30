@@ -1,0 +1,20 @@
+node_modules
+dist
+.env
+.env.*
+.cache
+.circle
+recovery_file*
+traces.jsonl
+console.jsonl
+*.log
+
+# Foundry
+contracts/broadcast
+
+# Build output and local clones
+contracts/out
+contracts/cache
+/arcbank
+# Vendored Foundry dependency, install with: forge install foundry-rs/forge-std
+lib/
